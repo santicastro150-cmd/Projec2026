@@ -1,0 +1,623 @@
+body {
+    padding-top: 56px;
+}
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.text-center{
+  color: rgb(255, 255, 255);
+  font-size: 40px;
+  font-weight: bold;
+  text-shadow: 5px 5px color(black red) ;
+}
+
+.text-center{
+  background-color: rgba(26, 26, 28, 0.977);
+}
+.card-body{
+  background-color:black ;
+  color: white;
+  box-shadow: 0 4px 10px grey;
+}
+
+
+.card-img-top{
+  transition: transform 0.3S ease;
+  box-shadow: 4px 8px 10px;
+}
+
+.card-img-top:hover{
+  transform: scale(1.1);
+
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.5rem;
+}
+.testimonial {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+iframe {
+    width: 100%;
+    border: 0;
+    height: 350px;
+}
+.marquee {
+  overflow: hidden;
+  position: relative;
+}
+.marquee-content {
+  display: flex;
+  animation: marquee 30s linear infinite;
+}
+.marquee-content img {
+  max-height: 50px;
+  object-fit: contain;
+}
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+.carousel-item img{
+    height: 80vh;
+    width: 90vw;
+}
+.Home{
+    font-size: 25px;
+    font-weight: 100px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-family: Arial, sans-serif;
+    text-shadow: 5px red 5px 5px;
+    
+}
+
+.Body{
+    background-color: rgba(60, 66, 73, 0.432);
+}
+
+.Titul{
+    background-color: gray;
+    font-size: 10 px;
+}
+.Consolas{ font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color:white;
+    text-align: center;
+    text-shadow: 0 0 5px #57aeae, 0 0 10px #374343, 0 0 20px #6881a6, 0 0 30px #365380;
+    background-color: #3e74af71;
+    padding: 15px 30px;
+    border-radius: 15px;
+}
+
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+.cards-play{
+    background-color: rgb(157, 149, 226);
+    border-radius: 15px;
+    box-shadow: 3px 8px 20px rgba(53, 50, 50, 0.486);
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-play img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(43, 43, 222, 0.671);
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-play:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-play:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-play h3{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-bottom: 10px;
+        font-family: 'Trebuchet MS', sans-serif;
+}
+.cards-play p{
+    font-size: 15px;
+    color: rgb(53, 50, 50);
+        font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+.cards-XBOX{
+    background-color: rgb(166, 233, 186);
+    border-radius: 15px;
+    box-shadow: 3px 8px 20px rgba(53, 50, 50, 0.486);
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-XBOX img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(5, 95, 36, 0.671);
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-XBOX:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-XBOX:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-XBOX h3{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-bottom: 10px;
+        font-family: 'Trebuchet MS', sans-serif;
+}
+.cards-XBOX p{
+    font-size: 15px;
+    color: rgb(53, 50, 50);
+        font-family: Arial, Helvetica, sans-serif;
+}
+
+.cards-Nintendo{
+    background-color: rgb(243, 195, 195);
+    border-radius: 15px;
+    box-shadow: 3px 8px 20px rgba(0, 0, 0, 0.486);
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-Nintendo img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(218, 17, 17, 0.671);
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-Nintendo:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-Nintendo:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-Nintendo h3{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+.cards-Nintendo p{
+    font-size: 15px;
+    color: rgb(53, 50, 50);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cards-Steamdeck{
+    background-color: rgb(156, 156, 161);
+    border-radius: 15px;
+    box-shadow: 3px 8px 20px rgba(53, 50, 50, 0.486);
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-Steamdeck img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(66, 66, 74, 0.495);
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-Steamdeck:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-Steamdeck:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-Steamdeck h3{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-bottom: 10px;
+        font-family: 'Trebuchet MS', sans-serif;
+}
+.cards-steamdeck p{
+    font-size: 15px;
+    color: rgb(53, 50, 50);
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 700;
+}
+
+.cards-RE9{
+    background-color: rgb(249, 239, 239);
+    border-radius: 15px;
+    box-shadow: transparent;
+    padding: 10px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-RE9 img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(218, 17, 17, 0.671);
+    padding: 0px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-RE9:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-RE9:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-RE9 h5{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.cards-RE9 h5:hover{
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+.cards-RE9 p{
+    font-size: 15px;
+    color: rgb(181, 179, 179);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: justify;
+}
+.cards-RE9{
+    background-color: #0b0b0bb5;
+  color: white;
+}
+.list-groupRE9{
+  background-color: rgba(127, 119, 119, 0.578);
+    border-radius: 15px;
+    box-shadow: rgba(78, 77, 77, 0.515);
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.cards-linkRE9{
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #292665b0, #3c44d7);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 30px;
+    transition: 0.3s;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+    font-size: 14px;
+}
+
+
+
+
+.card-juegos{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* para que bajen si no caben */
+  justify-content: center;
+}
+
+
+.cards-GTAV{
+    background-color: rgb(206, 255, 206);
+    border-radius: 15px;
+    box-shadow: transparent;
+    padding: 10px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-GTAV img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(126, 248, 167, 0.671);
+    padding: 0px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-GTAV:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-GTAV:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-GTAV h5{
+    color: rgb(17, 17, 17);
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family:'Gill Sans MT' sans-serif;
+    text-align: center;
+}
+.cards-GTAV h5:hover{
+    filter: grayscale(0%);
+    transform: scale(1.1);
+    background-color: rgb(164, 247, 164);
+}
+.cards-GTAV p{
+    font-size: 15px;
+    color: rgb(19, 19, 19);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: justify;
+}
+.cards-GTAV{
+  background-color: rgba(215, 250, 217, 0.541);
+  color: rgb(0, 0, 0);
+}
+.list-groupGTAV{
+  background-color: rgba(235, 233, 233, 0.578);
+    border-radius: 15px;
+    box-shadow: rgba(78, 77, 77, 0.515);
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.list-groupGTAV:hover{
+    filter: grayscale(0);
+    transform: scale(1);
+    background-color: rgb(156, 226, 156);
+}
+.cards-linkGTAV{
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #292665b0, #3c44d7);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 30px;
+    transition: 0.3s;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+    font-size: 14px;
+}
+
+
+.cards-COOT{
+    background-color: rgb(39, 168, 67);
+    border-radius: 15px;
+    box-shadow: transparent;
+    padding: 10px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-COOT img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(255, 135, 43, 0.671);
+    padding: 0px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-COOT:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-COOT:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-COOT h5{
+    color: rgb(17, 17, 17);
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family:Verdana, Tahoma, sans-serif;
+    text-align: center;
+    white-space: nowrap;
+}
+.cards-COOT h5:hover{
+    filter: grayscale(0%);
+    transform: scale(1.1);
+    background-color: rgb(242, 158, 125);
+}
+.cards-COOT p{
+    font-size: 15px;
+    color: rgb(230, 111, 42);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: justify;
+}
+.cards-COOT{
+  background-color: rgba(255, 207, 191, 0.541);
+  color: rgb(0, 0, 0);
+}
+.list-groupCOOT{
+  background-color: rgba(255, 201, 139, 0.578);
+    border-radius: 15px;
+    box-shadow: rgba(255, 195, 135, 0.515);
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.list-groupCOOT:hover{
+    filter: grayscale(0);
+    transform: scale(1);
+    background-color: rgb(255, 158, 94);
+}
+.cards-linkCOOT{
+    padding: 10px 22px;
+    background: linear-gradient(45deg, #292665b0, #3c44d7);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 30px;
+    transition: 0.3s;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+    font-size: 14px;
+}
+
+
+.cards-HALO{
+    background-color: rgb(189, 203, 192);
+    border-radius: 15px;
+    box-shadow: transparent;
+    padding: 10px;
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cards-HALO img{
+    width: 150px;
+    height: 80px;
+    object-fit: contain;
+    filter: grayscale(100%); /*activar grises*/
+    border-radius: 10px;
+    background-color: rgba(174, 169, 166, 0.671);
+    padding: 0px;
+    margin-bottom: 15px;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.cards-HALO:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgb(29, 32, 37);
+}
+.cards-HALO:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.2);
+}
+.cards-HALO h5{
+    color: rgb(17, 17, 17);
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family:Verdana, Tahoma, sans-serif;
+    text-align: center;
+    white-space: nowrap;
+}
+.cards-HALO h5:hover{
+    filter: grayscale(0%);
+    transform: scale(1.1);
+    background-color: rgb(45, 82, 215);
+}
+.cards-HALO p{
+    font-size: 15px;
+    color: rgb(19, 19, 19);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: justify;
+}
+.cards-HALO{
+  background-color: rgba(141, 178, 251, 0.541);
+  color: rgb(0, 0, 0);
+}
+.list-groupHALO{
+  background-color: rgba(221, 225, 218, 0.578);
+    border-radius: 15px;
+    box-shadow: rgba(229, 243, 235, 0.515);
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.cards-linkHALO{
+    padding: 10px 22px;
+    background: linear-gradient(45deg, #292665b0, #3c44d7);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 30px;
+    transition: 0.3s;
+    white-space: nowrap;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
+    font-size: 14px;
+}
+
+.carrusel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.carousel-caption  h5{
+    background-color: black;
+    font-family:'Arial Narrow', Arial, sans-serif;
+}
+.carousel-caption p{
+    background-color: black;
+    font-family:'Arial Narrow', Arial, sans-serif;
+}
+.Consolas h1{
+    background-color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.articulo h2{
+    background-color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: whitesmoke;
+}
+
+
+
+
+#pie{
+  background-color: rgb(25, 24, 24);
+  color: white;
+  text-align: center;
+}
+
+
+[class^="fa-solid"]{
+    display: block;
+    color: white;
+    font-size: 18px;
+}
